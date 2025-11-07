@@ -1,0 +1,27 @@
+body{
+  font-family: sans-serif;
+  
+}
+header{
+    background-color: #15611a;
+    text-align: center;
+    padding: 15px;
+    color: white;
+}
+main{
+    background-color: #5da362;
+    padding: 15px;
+}
+div{
+    display: flex;
+    margin: 1px;
+    padding: 18px;
+}
+footer{
+    background-color: #15611a;
+    text-align: center;
+    padding: 5px;
+}
+p{
+    padding: 10px;
+}
